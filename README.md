@@ -2,6 +2,8 @@
 
 A C# console application to help kids train for Battle of Books competitions through interactive quizzes.
 
+This repository is also used to test the contribution workflow.
+
 ## Features
 
 - **Book Library**: Manage a collection of books with questions
